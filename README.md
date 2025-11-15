@@ -4,7 +4,8 @@
 ## MAGNETIC FIELD INTENSITY FOR A STRAIGHT CONDUCTOR
 A long straight current-carrying conductor produces a magnetic field around it in the form of concentric circles. The magnetic field intensity depends on the amount of current flowing through the conductor and the distance from the wire. The field is stronger close to the conductor and becomes weaker as the distance increases.
 
-<img width="497" height="470" alt="image" src="https://github.com/user-attachments/assets/9dc26fb5-4609-4806-9b89-827c462c0d26" />
+<img width="498" height="385" alt="Screenshot 2025-11-15 052814" src="https://github.com/user-attachments/assets/0365f855-5876-4392-ba36-5bff711d0768" />
+
 
 ## MAGNETIC FIELD INTENSITY FOR A CIRCULAR CONDUCTOR
 When current flows through a circular loop, every small section of the loop contributes to the magnetic field at the center. These contributions add up to produce a strong and almost uniform magnetic field at the center of the loop. The field depends on the current, the radius of the loop, and the number of turns in the coil.
