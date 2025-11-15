@@ -9,7 +9,8 @@ A long straight current-carrying conductor produces a magnetic field around it i
 
 ## MAGNETIC FIELD INTENSITY FOR A CIRCULAR CONDUCTOR
 When current flows through a circular loop, every small section of the loop contributes to the magnetic field at the center. These contributions add up to produce a strong and almost uniform magnetic field at the center of the loop. The field depends on the current, the radius of the loop, and the number of turns in the coil.
-<img width="1000" height="771" alt="image" src="https://github.com/user-attachments/assets/708f6725-f47d-40a9-ac37-1669c745f45b" />
+<img width="1057" height="648" alt="Screenshot 2025-11-15 053358" src="https://github.com/user-attachments/assets/db67db55-69a9-4fcb-8fbc-affb2babc729" />
+
 ## ANALOGY
 * The magnetic field around a straight conductor can be understood using the analogy of a tall tree. When a squirrel (representing the current) climbs up or down the tree, birds fly around the trunk in circular paths. This shows how the magnetic field forms concentric circles around the conductor. The closer you stand to the tree, the louder the birds flap their wings, indicating that the magnetic field intensity is strongest near the wire and decreases as you move farther away.
 
